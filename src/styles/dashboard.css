@@ -1,0 +1,109 @@
+.dashboard-title {
+font-size: 48px;
+font-weight: 800;
+color: #0f172a;
+margin-bottom: 30px;
+}
+
+.section-title {
+margin-top: 40px;
+margin-bottom: 20px;
+font-size: 34px;
+color: #0f172a;
+}
+
+.cards {
+display: flex;
+gap: 25px;
+flex-wrap: wrap;
+margin-bottom: 40px;
+}
+
+.card {
+flex: 1;
+min-width: 280px;
+background: #ffffff;
+border-radius: 24px;
+padding: 30px;
+box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+transition: all 0.3s ease;
+position: relative;
+overflow: hidden;
+}
+
+.card:hover {
+transform: translateY(-8px);
+box-shadow: 0 25px 45px rgba(0,0,0,0.12);
+}
+
+.card::before {
+content: "";
+position: absolute;
+top: -40px;
+right: -40px;
+width: 120px;
+height: 120px;
+background: rgba(59,130,246,0.08);
+border-radius: 50%;
+}
+
+.card-icon {
+font-size: 42px;
+margin-bottom: 15px;
+}
+
+.card h3 {
+color: #334155;
+margin-bottom: 15px;
+}
+
+.card p {
+font-size: 48px;
+font-weight: bold;
+color: #2563eb;
+}
+
+.recent-table {
+width: 100%;
+background: white;
+border-radius: 20px;
+overflow: hidden;
+border-collapse: collapse;
+box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.recent-table th {
+background: #2563eb;
+color: white;
+padding: 18px;
+}
+
+.recent-table td {
+padding: 18px;
+border-bottom: 1px solid #e2e8f0;
+}
+
+.recent-table tr:hover {
+background: #f8fafc;
+}
+
+.charts-container {
+display: flex;
+gap: 25px;
+margin-top: 40px;
+flex-wrap: wrap;
+}
+
+.chart-card {
+flex: 1;
+min-width: 450px;
+background: white;
+border-radius: 24px;
+padding: 25px;
+box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.chart-card h3 {
+color: #0f172a;
+margin-bottom: 20px;
+}

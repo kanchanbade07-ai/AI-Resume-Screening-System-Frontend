@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+font-family: "Segoe UI", sans-serif;
+background: #f8fafc;
+color: #0f172a;
+}
+
+#root {
+width: 100%;
+min-height: 100vh;
+}
+
+/* Reusable Card Style */
+
+.page-card {
+background: white;
+
+border-radius: 20px;
+
+padding: 30px;
+
+box-shadow:
+0 10px 30px rgba(0,0,0,0.08);
+
+margin-bottom: 25px;
+}
+
+/* Reusable Page Title */
+
+.page-title {
+font-size: 36px;
+
+font-weight: 700;
+
+color: #0f172a;
+
+margin-bottom: 25px;
+}
+
+/* Reusable Section Title */
+
+.section-title {
+font-size: 24px;
+
+font-weight: 600;
+
+color: #334155;
+
+margin-bottom: 15px;
+}
+
+/* Buttons */
+
+button {
+cursor: pointer;
+transition: all 0.3s ease;
+}
+
+button:hover {
+transform: translateY(-2px);
+}
+
+/* Inputs */
+
+input,
+textarea,
+select {
+border: 1px solid #cbd5e1;
+
+border-radius: 10px;
+
+padding: 12px;
+
+font-size: 15px;
+
+outline: none;
+
+transition: 0.3s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+border-color: #2563eb;
+
+box-shadow:
+0 0 10px rgba(37,99,235,0.15);
+}
+
+/* Tables */
+
+table {
+width: 100%;
+border-collapse: collapse;
+}
+
+table th {
+background: #2563eb;
+color: white;
+}
+
+table th,
+table td {
+padding: 15px;
+text-align: center;
+}
+
+table tr:nth-child(even) {
+background: #f8fafc;
+}
+
+table tr:hover {
+background: #e2e8f0;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+width: 8px;
+}
+
+::-webkit-scrollbar-track {
+background: #e2e8f0;
+}
+
+::-webkit-scrollbar-thumb {
+background: #2563eb;
+border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+background: #1d4ed8;
+}
